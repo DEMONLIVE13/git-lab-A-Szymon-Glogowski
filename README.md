@@ -1,3 +1,5 @@
-# Moj pierwszy projekt
+# Kalkulator
 
-Projekt do nauki lokalnej kontroli wersji Git.
+Program do cwiczen z Git i pracy na galeziach.
+
+Uruchomienie: python3 main.py
