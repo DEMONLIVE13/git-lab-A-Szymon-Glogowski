@@ -1,5 +1,13 @@
 # Kalkulator
 
-Program do cwiczen z Git i pracy na galeziach.
+Projekt edukacyjny do cwiczen z Git i GitHub.
 
-Uruchomienie: python3 main.py
+## Funkcjonalnosc
+Program wyswietla komunikaty Dodawanie i Odejmowanie.
+
+## Uruchomienie
+Wymagany jest Python 3.
+
+```bash
+python3 main.py
+```
